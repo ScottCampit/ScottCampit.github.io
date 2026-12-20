@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#435272"/>
-  <rect x="14" y="46" width="36" height="4" rx="2" fill="#DB8749"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-1">SC</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" shape-rendering="crispEdges"><rect width="36" height="36" fill="#2F2F2F"/><rect x="2" y="2" width="9" height="9" fill="#7B61FF" fill-opacity="0.46"/><rect x="14" y="2" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="26" y="2" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="2" y="14" width="9" height="9" fill="#7B61FF" fill-opacity="0.76"/><rect x="14" y="14" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="26" y="14" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="2" y="26" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="14" y="26" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/><rect x="26" y="26" width="9" height="9" fill="#D2F898" fill-opacity="0.76"/></svg>

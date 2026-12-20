@@ -51,5 +51,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - brand/
+  - .venv-brand/
   - scripts/
   - vendor/

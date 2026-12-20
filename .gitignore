@@ -10,3 +10,7 @@ _site/
 Gemfile.lock
 vendor/
 .bundle/
+
+# Brand asset tooling
+.venv-brand/
+__pycache__/
