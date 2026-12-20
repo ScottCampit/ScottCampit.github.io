@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; width: {{W}}px; height: {{H}}px; overflow: hidden; }
+  body {
+    position: relative;
+    background: linear-gradient(90deg, #2F2F2F 0%, #2F2F2F 58%, #000000 100%);
+  }
+  .motif { position: absolute; left: 0; top: 0; width: {{W}}px; height: {{H}}px; line-height: 0; }
+  .block { position: absolute; left: {{LEFT}}px; top: {{TOP}}px; }
+  p { margin: 0; }
+  .headline {
+    font: 600 {{HEADLINE}}px/1.15 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+    color: #FCFCFC;
+    white-space: nowrap;
+  }
+  .headline .key { color: #D2F898; }
+  .subline {
+    margin-top: 10px;
+    font: 400 {{SUBLINE}}px/1.2 'Inter', sans-serif;
+    color: #BE98F8;
+    white-space: nowrap;
+  }
+  .cta {
+    margin-top: 26px;
+    font: 400 {{CTA}}px/1.2 'JetBrains Mono', monospace;
+    color: #BE98F8;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="motif">{{MOTIF}}</div>
+  <div class="block" id="block">
+    <p class="headline" id="headline">AI &times; science &times; <span class="key">diagnostics</span></p>
+    <p class="subline">Essays and ramblings</p>
+    <p class="cta">Read more at scottcampit.com</p>
+  </div>
+</body>
+</html>
