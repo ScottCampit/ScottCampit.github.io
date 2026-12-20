@@ -11,7 +11,7 @@ https://scottcampit.com
 - [Home](https://scottcampit.com/): Bio, role at TOBY, and contact links
 - [About](https://scottcampit.com/about/): Current urine VOC cancer detection work and background
 - [Publications](https://scottcampit.com/publications/): Peer-reviewed papers
-- [Writing](https://scottcampit.com/writing/): Writing index
+- [Writing](https://scottcampit.com/writing/): Essays and ramblings on AI, science and diagnostics
 
 ## Optional
 

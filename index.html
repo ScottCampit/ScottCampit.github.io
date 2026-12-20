@@ -37,7 +37,29 @@
 }
 </script>
 
+<section class="brand-hero" aria-label="What I write about">
+  <div class="brand-hero-inner">
+    <p class="display">AI &times; science &times; <span class="key">diagnostics</span></p>
+    <p class="subline">Essays and ramblings</p>
+  </div>
+  <div class="brand-hero-motif" aria-hidden="true"></div>
+</section>
+
 <div class="home-layout">
+  {% if site.posts.size > 0 %}
+  <section class="latest-writing" aria-labelledby="latest-writing-heading">
+    <h2 id="latest-writing-heading" class="cta-heading">Latest writing</h2>
+    <ul class="post-list">
+      {% for post in site.posts limit: 3 %}
+      <li>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="cta-text"><a href="{{ '/writing/' | relative_url }}">All writing</a></p>
+  </section>
+  {% endif %}
   <div class="home-left">
     <div class="hero-header">
       <img src="{{ '/images/profile.webp' | relative_url }}" alt="Portrait of Scott Campit" class="profile-photo" width="88" height="88">
@@ -48,7 +70,7 @@
       <p>More background is on the <a href="{{ '/about/' | relative_url }}">About</a> page, and peer-reviewed work is listed under <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
       <p>I earned my PhD at the University of Michigan, where I simulated biological processes and built AI models of cancer metabolism from multi-omics data to identify new biomarkers and support drug discovery. My work has been published in peer-reviewed journals, including Communications Biology, Cancer &amp; Metabolism, and Clinical &amp; Experimental Metastasis. My academic research was funded by the NIH/NCI, the U.S. Department of Education (GAANN fellowship), and private institutions.</p>
       <p>Throughout my career, I&rsquo;ve applied AI to real-world data and high-impact problems. I&rsquo;ve built clinical AI/NLP models for Medicare reimbursement, led a technical team as Head of Technology building AI products in the life sciences, and, as a founder, helped companies with AI transformation, enablement, and implementation.</p>
-      <p>Feel free to <a href="https://calendar.app.google/9tfZvkxyzZLi2U9D7" target="_blank" rel="noopener">reach out for coffee</a> &mdash; I love talking about all things science, diagnostics, technology, and AI.</p>
+      <p>Feel free to <a href="https://calendar.app.google/9tfZvkxyzZLi2U9D7" target="_blank" rel="noopener">reach out for coffee</a>. I love talking about all things science, diagnostics, technology, and AI.</p>
     </div>
   </div>
 </div>

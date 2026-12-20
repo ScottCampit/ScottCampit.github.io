@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% comment %}
+  Essay pages are light for long reading. The light area uses only off-white,
+  charcoal and violet (decoration). pale-lime, electric-yellow and lavender
+  fail on light grounds, so they are not used here.
+  jekyll-seo-tag already emits BlogPosting JSON-LD for posts.
+{% endcomment %}
+<article class="essay">
+  <div class="essay-inner">
+    <header class="essay-header">
+      <p class="essay-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.description %}<p class="essay-dek">{{ page.description | escape }}</p>{% endif %}
+    </header>
+    <div class="essay-body">
+      {{ content }}
+    </div>
+    <p class="essay-foot"><a href="{{ '/writing/' | relative_url }}">All writing</a></p>
+  </div>
+</article>

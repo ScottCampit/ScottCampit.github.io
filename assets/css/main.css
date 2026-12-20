@@ -123,6 +123,46 @@ a:hover { text-decoration-color: var(--decor); text-decoration-thickness: 2px; }
   font-size: 15px;
 }
 
+/* ============ BRAND HERO ============ */
+
+.brand-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--gradient);
+  margin-top: 24px;
+}
+.brand-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 56px 40px 52px;
+}
+.brand-hero .display {
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--off-white);
+}
+.brand-hero .display .key { color: var(--pale-lime); }
+.brand-hero .subline {
+  margin-top: 10px;
+  font-size: clamp(20px, 2.6vw, 28px);
+  color: var(--lavender);
+}
+/* The motif only fills the margin right of the text column, so no tile sits behind text. */
+.brand-hero-motif {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: max(0px, calc(50% - 400px));
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: auto 100%;
+}
+
 /* ============ HOME PAGE ============ */
 
 .home-layout {
@@ -276,9 +316,104 @@ footer > p a {
   overflow-wrap: break-word;
 }
 
+/* ============ WRITING LISTS ============ */
+
+.latest-writing { margin-bottom: 40px; }
+.post-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.post-list time {
+  display: block;
+  font-family: var(--mono-font);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.post-list a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 6px 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.post-list p {
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+/* ============ ESSAY (LIGHT READING PAGE) ============ */
+
+.essay {
+  background: var(--off-white);
+  color: var(--charcoal);
+  margin-top: 24px;
+}
+.essay-inner {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 56px 24px 64px;
+}
+.essay :focus-visible { outline-color: var(--charcoal); }
+.essay h1, .essay h2, .essay h3 { color: var(--charcoal); }
+.essay h1 { font-size: clamp(32px, 5vw, 44px); }
+.essay-meta {
+  font-family: var(--mono-font);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.essay-dek {
+  margin-top: 14px;
+  font-size: 20px;
+}
+.essay-header { margin-bottom: 36px; }
+.essay a {
+  color: var(--charcoal);
+  text-decoration-color: var(--violet);
+  text-decoration-thickness: 2px;
+}
+.essay a:hover { text-decoration-thickness: 3px; }
+.essay-body {
+  font-size: 19px;
+  line-height: 1.7;
+}
+.essay-body > * + * { margin-top: 1.1em; }
+.essay-body h2 { font-size: 28px; margin-top: 1.8em; }
+.essay-body h3 { font-size: 22px; margin-top: 1.6em; }
+.essay-body ul, .essay-body ol { padding-left: 1.4em; }
+.essay-body li + li { margin-top: 0.4em; }
+.essay-body blockquote {
+  padding-left: 1.2em;
+  font-style: italic;
+}
+.essay-body img { max-width: 100%; height: auto; display: block; }
+.essay-body code {
+  font-family: var(--mono-font);
+  font-size: 0.88em;
+}
+.essay-body pre {
+  background: var(--charcoal);
+  color: var(--off-white);
+  padding: 16px 18px;
+  overflow-x: auto;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.essay-body pre code { font-size: inherit; }
+.essay-foot {
+  margin-top: 48px;
+  font-family: var(--mono-font);
+  font-size: 15px;
+}
+
 /* ============ RESPONSIVE ============ */
 
 @media (max-width: 900px) {
+  .brand-hero-motif { display: none; }
+  .brand-hero-inner { padding: 40px 24px 36px; }
   .home-layout { padding: 32px 24px 0; }
   .site-header { padding: 16px 24px 0; }
   .page { padding: 24px 24px 40px; }
